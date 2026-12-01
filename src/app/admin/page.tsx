@@ -8,7 +8,7 @@ const initial = {
   heroTitle: 'MAKE SOUND MOVE.',
   heroSubtitle: 'Singer. Songwriter. Producer. Built around the song.',
   bio: 'Modern Jewish pop, electronic energy and emotionally direct songwriting — made to live beyond the first listen.',
-  email: 'mosheybc11@gmail.com',
+  email: 'booking.mosherosenfeld@gmail.com',
   instagram: 'https://www.instagram.com/moshe_rosenfeld19/',
   tiktok: 'https://www.tiktok.com/@moshe_rosenfeld19/',
   spotify: 'https://open.spotify.com/search/MosheRosenfeld',
