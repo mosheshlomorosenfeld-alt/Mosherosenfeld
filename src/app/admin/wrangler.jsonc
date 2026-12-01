@@ -1,0 +1,18 @@
+{
+  "name": "rosenfeld-productions-website",
+  "main": "worker.js",
+  "compatibility_date": "2026-01-01",
+  "assets": {
+    "directory": "public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rosenfeld-site-db"
+    }
+  ],
+  "secrets": {
+    "required": ["BANDSINTOWN_API_KEY"]
+  }
+}
