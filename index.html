@@ -1,0 +1,2189 @@
+<!doctype html>
+<html lang="en" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#cfe6f7">
+<title>Moshe Rosenfeld — Mind Games</title>
+<meta name="description" content="Moshe Rosenfeld is a singer, songwriter and producer in New Jersey. New single Mind Games, out now.">
+<meta property="og:title" content="Moshe Rosenfeld — Mind Games">
+<meta property="og:description" content="Singer, songwriter and producer. New single Mind Games, out now.">
+<meta property="og:type" content="music.musician">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400..800;1,400..800&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Moshe Rosenfeld — "Mind Games" era
+   One palette, drawn from the artist's own light-blue cover art:
+   sky page, cloud surfaces, cobalt for play, navy for type, crimson for the call to act.
+   Every cover, stage and signature is CSS so the catalog reads as one design system. */
+
+:root {
+  --sky: #d9ecfa;
+  --sky-2: #a4cfee;
+  --cloud: #f8fbff;
+  --navy: #0b1838;
+  --navy-2: #223663;
+  --cobalt: #2e5bff;
+  --cobalt-2: #1d43d1;
+  --red: #d7263d;
+  --red-2: #b21c31;
+  --rule: rgba(11, 24, 56, 0.2);
+  --serif: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --gutter: clamp(1.15rem, 4vw, 3.5rem);
+  --max: 82rem;
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #23408f 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #7d1b2c 0%, transparent 52%),
+    linear-gradient(150deg, #0b1734 0%, #132559 45%, #070f26 100%);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+/* ---------- season themes ---------- */
+html[data-theme='spring'] {
+  --sky: #e3f3ec;
+  --sky-2: #b4decb;
+  --cloud: #f7fcf9;
+  --navy: #0e2a26;
+  --navy-2: #244d46;
+  --cobalt: #1f7a68;
+  --cobalt-2: #155c4e;
+  --red: #d9435f;
+  --red-2: #b52d48;
+  --rule: rgba(14, 42, 38, 0.2);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #1f6b5c 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #942c47 0%, transparent 52%),
+    linear-gradient(150deg, #0c2420 0%, #163d36 45%, #081815 100%);
+}
+html[data-theme='summer'] {
+  --sky: #fdf2df;
+  --sky-2: #f6d5a4;
+  --cloud: #fffbf4;
+  --navy: #102445;
+  --navy-2: #2c436b;
+  --cobalt: #0d74d1;
+  --cobalt-2: #0856a3;
+  --red: #df4726;
+  --red-2: #b83316;
+  --rule: rgba(16, 36, 69, 0.2);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #1565a8 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #b8421b 0%, transparent 52%),
+    linear-gradient(150deg, #0c1f3d 0%, #153766 45%, #081429 100%);
+}
+html[data-theme='autumn'] {
+  --sky: #f5e6d5;
+  --sky-2: #e2be9b;
+  --cloud: #fdf7f0;
+  --navy: #2a1714;
+  --navy-2: #57342c;
+  --cobalt: #b3511c;
+  --cobalt-2: #8c3c11;
+  --red: #c23321;
+  --red-2: #992214;
+  --rule: rgba(42, 23, 20, 0.2);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #7d3a1e 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #8c2323 0%, transparent 52%),
+    linear-gradient(150deg, #241210 0%, #3d1e19 45%, #170a09 100%);
+}
+html[data-theme='winter'] {
+  --sky: #e4effa;
+  --sky-2: #b7d3ee;
+  --cloud: #f8fbff;
+  --navy: #0a1930;
+  --navy-2: #243e63;
+  --cobalt: #2556d4;
+  --cobalt-2: #193ea3;
+  --red: #c82240;
+  --red-2: #9e1730;
+  --rule: rgba(10, 25, 48, 0.2);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #2b5096 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #59203a 0%, transparent 52%),
+    linear-gradient(150deg, #071326 0%, #102447 45%, #050c1a 100%);
+}
+html[data-theme='chanukah'] {
+  --sky: #e6efff;
+  --sky-2: #b9d2ff;
+  --cloud: #fafcff;
+  --navy: #0a1b47;
+  --navy-2: #213c7a;
+  --cobalt: #1d4ed8;
+  --cobalt-2: #1538a3;
+  --red: #c98a12;
+  --red-2: #a16c08;
+  --rule: rgba(10, 27, 71, 0.2);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #1d4ed8 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #a67312 0%, transparent 52%),
+    linear-gradient(150deg, #081538 0%, #102a6b 45%, #050e26 100%);
+}
+html[data-theme='high-holidays'] {
+  --sky: #f7f4ec;
+  --sky-2: #e6dac0;
+  --cloud: #ffffff;
+  --navy: #1b2238;
+  --navy-2: #444d69;
+  --cobalt: #9c7424;
+  --cobalt-2: #7a5816;
+  --red: #9c7424;
+  --red-2: #7a5816;
+  --rule: rgba(27, 34, 56, 0.18);
+  --hero-bg:
+    radial-gradient(90% 70% at 78% 18%, #7a5b1e 0%, transparent 58%),
+    radial-gradient(80% 80% at 8% 96%, #313e63 0%, transparent 52%),
+    linear-gradient(150deg, #131829 0%, #232b45 45%, #0c101c 100%);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding-bottom: 4.6rem;
+  background: var(--sky);
+  color: var(--navy);
+  font-family: var(--sans);
+  font-size: 1.09rem;
+  line-height: 1.68;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+button, input, textarea { font: inherit; color: inherit; }
+::selection { background: var(--cobalt); color: #fff; }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+
+.skip {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  background: var(--navy); color: #fff; padding: 0.6rem 1rem; font-weight: 600;
+}
+.skip:focus { top: 1rem; }
+
+/* ---------- type ---------- */
+
+.title-1, .title-2, .title-3, .hero-title, .footer-name, .contact-title {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.02;
+  margin: 0;
+  text-wrap: balance;
+}
+.title-1 { font-size: clamp(2.9rem, 7.4vw, 6.4rem); }
+.title-2 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); }
+.title-3 { font-size: clamp(1.5rem, 2.5vw, 2rem); line-height: 1.06; }
+.lede {
+  font-size: clamp(1.08rem, 1.5vw, 1.26rem);
+  line-height: 1.58;
+  max-width: 32em;
+  margin: 0;
+  color: var(--navy-2);
+}
+
+/* ---------- announcement + nav ---------- */
+
+.announce {
+  display: block;
+  padding: 0.58rem var(--gutter);
+  background: var(--red);
+  color: var(--cloud);
+  text-align: center;
+  font-size: 0.93rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.announce u { text-underline-offset: 0.2em; }
+.announce:hover u { text-decoration-thickness: 2px; }
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.78rem var(--gutter);
+  background: color-mix(in srgb, var(--sky) 88%, transparent);
+  backdrop-filter: blur(16px) saturate(140%);
+  border-bottom: 1px solid var(--rule);
+}
+.nav-side {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.85rem, 1.9vw, 1.7rem);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+.nav-side--end { justify-content: flex-end; }
+.nav-side a { text-decoration: none; }
+.nav-side a:hover { text-decoration: underline; }
+.nav-name {
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.nav-cta {
+  background: var(--navy);
+  color: var(--cloud) !important;
+  padding: 0.42rem 0.95rem;
+  border-radius: 2px;
+  font-weight: 600;
+}
+.nav-cta:hover { background: var(--navy-2); text-decoration: none; }
+.nav-ig { display: grid; place-items: center; width: 2rem; height: 2rem; }
+.nav-ig svg { width: 1.3rem; height: 1.3rem; }
+.nav-ig:hover { color: var(--red); }
+.nav-menu { display: none; }
+.nav-menu summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--navy);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.nav-menu summary::-webkit-details-marker { display: none; }
+.nav-menu[open] summary { background: var(--navy); color: var(--cloud); }
+.nav-menu nav {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.55rem);
+  min-width: 11rem;
+  display: grid;
+  background: var(--cloud);
+  border: 1px solid var(--navy);
+  box-shadow: 0 22px 45px -24px rgba(16, 31, 69, 0.6);
+}
+.nav-menu nav a {
+  padding: 0.7rem 1rem;
+  text-decoration: none;
+  border-top: 1px solid var(--rule);
+  font-size: 0.95rem;
+}
+.nav-menu nav a:first-child { border-top: 0; }
+.nav-menu nav a:hover { background: var(--sky); }
+
+@media (max-width: 64rem) {
+  .nav { grid-template-columns: 1fr auto; }
+  .nav-side { display: none; }
+  .nav-name { justify-self: start; }
+  .nav-menu { display: block; position: relative; justify-self: end; }
+}
+
+/* ---------- hero: the sleeve, full bleed ---------- */
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: stretch;
+  min-height: min(84svh, 46rem);
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--hero-bg);
+  color: var(--cloud);
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: -20% -10%;
+  background: repeating-radial-gradient(circle at 66% 48%, rgba(207, 230, 247, 0.13) 0 1px, transparent 1px 34px);
+  transform: rotate(8deg) scaleY(0.92);
+  mask-image: radial-gradient(closest-side at 66% 48%, #000 25%, transparent 72%);
+  pointer-events: none;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.14;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.15rem;
+  padding: clamp(2rem, 5vw, 3.6rem) 0 clamp(2rem, 4.5vw, 3rem) max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter)));
+}
+.hero-flag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f0f6ff;
+}
+.flag-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--red);
+  box-shadow: 0 0 0 0 rgba(215, 38, 61, 0.6);
+  animation: pulse 2.6s ease-out infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(215, 38, 61, 0.55); }
+  70% { box-shadow: 0 0 0 0.7rem rgba(215, 38, 61, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(215, 38, 61, 0); }
+}
+.hero-title {
+  font-size: clamp(3.8rem, 11vw, 9.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.03em;
+  margin-left: -0.03em;
+  color: #ffffff;
+}
+.hero-title em {
+  display: block;
+  font-style: normal;
+  font-weight: 700;
+  color: #ff99aa;
+  letter-spacing: -0.035em;
+}
+.hero-lede {
+  margin: 0;
+  max-width: 28rem;
+  font-size: clamp(1.06rem, 1.45vw, 1.24rem);
+  line-height: 1.66;
+  color: #eff5ff;
+}
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.4rem; }
+.hero-fine {
+  margin: 0.25rem 0 0;
+  font-size: 0.94rem;
+  color: #d2e2ff;
+  letter-spacing: 0.015em;
+}
+.hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.8rem;
+  margin: 0.6rem 0 0;
+  padding-top: 0.95rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: 0.92rem;
+}
+.hero-facts div { display: grid; }
+.hero-facts dt { color: #c2d7fa; font-size: 0.84rem; }
+.hero-facts dd { margin: 0; color: #ffffff; font-weight: 600; }
+
+.hero-sleeve {
+  position: relative;
+  z-index: 2;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 0.9rem;
+  padding: clamp(1rem, 2.5vw, 1.9rem) max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))) clamp(1.5rem, 4vw, 3rem) 1rem;
+}
+.hero-sleeve .sleeve {
+  width: 100%;
+  max-width: 27rem;
+  margin-left: auto;
+  transform: rotate(-2.2deg);
+}
+.sleeve-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+.sleeve {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 2px;
+  isolation: isolate;
+  color: #eef4ff;
+  box-shadow:
+    0 50px 90px -44px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.09) inset;
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.hero-sleeve:hover .sleeve { transform: rotate(-1deg) translateY(-4px); }
+.sleeve::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.16;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.sleeve--mind {
+  background:
+    radial-gradient(120% 120% at 12% 8%, #2c4fa8 0%, transparent 55%),
+    radial-gradient(90% 90% at 88% 92%, #7d1b2c 0%, transparent 55%),
+    linear-gradient(160deg, #0e1b3d 0%, #14285f 48%, #060c1e 100%);
+}
+.sleeve-rings {
+  position: absolute;
+  inset: -12% -12%;
+  background: repeating-radial-gradient(circle at 50% 46%, rgba(207, 230, 247, 0.24) 0 1px, transparent 1px 26px);
+  transform: rotate(8deg) scaleY(0.92);
+  mask-image: radial-gradient(closest-side, #000 30%, transparent 78%);
+}
+.sleeve-mark {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 25%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 36% 32%, #ff5a6d, #d7263d 62%, #6d1020 100%);
+  box-shadow: 0 0 70px rgba(215, 38, 61, 0.45);
+}
+.sleeve-type {
+  position: absolute;
+  left: clamp(1rem, 5%, 1.9rem);
+  bottom: clamp(1.9rem, 9%, 3rem);
+  font-family: var(--serif);
+  font-size: clamp(2.2rem, 4.6vw, 3.9rem);
+  font-weight: 600;
+  line-height: 0.8;
+  letter-spacing: -0.025em;
+  text-shadow: 0 2px 30px rgba(0, 0, 0, 0.45);
+}
+.sleeve-foot {
+  position: absolute;
+  left: clamp(1rem, 5%, 1.9rem);
+  top: clamp(1rem, 5%, 1.7rem);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+}
+.hero-sleeve figcaption {
+  max-width: 27rem;
+  margin-left: auto;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #dce9ff;
+  text-align: right;
+}
+
+@media (max-width: 60rem) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    padding-bottom: 2.4rem;
+  }
+  .hero-sleeve {
+    padding: 1.5rem var(--gutter) 0;
+    order: 1;
+    align-items: flex-start;
+  }
+  .hero-sleeve .sleeve { width: 58vw; max-width: 16rem; margin: 0; transform: rotate(-1.8deg); }
+  .hero-sleeve figcaption { display: none; }
+  .hero-copy {
+    padding: 1.25rem var(--gutter) 0;
+    order: 2;
+    gap: 0.8rem;
+  }
+  .hero-title { font-size: clamp(3.2rem, 16vw, 4.4rem); }
+  .hero-lede { font-size: 1rem; }
+  .hero-facts { gap: 0.4rem 1.2rem; margin-top: 0.3rem; }
+  .hero::before { mask-image: radial-gradient(closest-side at 50% 30%, #000 20%, transparent 70%); }
+}
+
+/* ---------- buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 2.9rem;
+  padding: 0 1.3rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: transparent;
+  font-size: 0.98rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+.btn-cobalt { background: var(--cobalt); color: #fff; box-shadow: 0 14px 26px -16px rgba(46, 91, 255, 0.9); }
+.btn-cobalt:hover { background: var(--cobalt-2); transform: translateY(-1px); }
+.btn-red { background: var(--red); color: #fff; }
+.btn-red:hover { background: var(--red-2); transform: translateY(-1px); }
+.btn-red:disabled { opacity: 0.65; cursor: progress; transform: none; }
+.btn-line { border-color: var(--navy); color: var(--navy); }
+.btn-line:hover { background: var(--navy); color: var(--cloud); }
+.btn-line-light { border-color: rgba(246, 250, 254, 0.35); color: var(--cloud); }
+.btn-line-light:hover { background: rgba(246, 250, 254, 0.12); border-color: var(--cloud); }
+.btn-glass {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.48);
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px);
+}
+.btn-glass:hover { background: rgba(255, 255, 255, 0.24); border-color: #ffffff; }
+.btn-paper { background: var(--cloud); color: var(--navy); }
+.btn-paper:hover { background: #fff; transform: translateY(-1px); }
+.btn-sky { background: var(--sky); color: var(--navy); }
+.btn-sky:hover { background: #fff; }
+
+.glyph {
+  width: 0.72rem;
+  height: 0.85rem;
+  flex: none;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+}
+.btn[aria-pressed='true'] .glyph,
+.player.is-playing .glyph,
+.cover.is-playing .glyph {
+  clip-path: none;
+  background: linear-gradient(to right, currentColor 0 34%, transparent 34% 66%, currentColor 66% 100%);
+}
+
+/* ---------- sections ---------- */
+
+.section {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(3.4rem, 7.5vw, 6rem) var(--gutter);
+}
+.head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem 2.5rem;
+  margin-bottom: clamp(1.8rem, 4vw, 2.8rem);
+}
+.head-note {
+  margin: 0;
+  max-width: 26rem;
+  font-size: 0.98rem;
+  color: var(--navy-2);
+}
+#music, #live, #about, #contact { border-top: 1px solid var(--rule); }
+
+/* ---------- music ---------- */
+
+.releases {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.8vw, 2.4rem);
+}
+.cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  overflow: hidden;
+  cursor: pointer;
+  isolation: isolate;
+  box-shadow: 0 26px 48px -30px rgba(16, 31, 69, 0.75);
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.4s ease;
+}
+.cover-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+.cover.has-img .cover-type { display: none; }
+.cover.has-img .cover-play { z-index: 2; }
+.release-full-credits {
+  margin-top: 0.45rem;
+  font-size: 0.92rem;
+  color: var(--navy-2);
+}
+.release-full-credits summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--navy);
+}
+.release-full-credits p {
+  margin: 0.45rem 0 0;
+  white-space: pre-line;
+  line-height: 1.55;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--red);
+}
+.credits-section { border-top: 1px solid var(--rule); }
+.credits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 3px solid var(--red);
+}
+.credit-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.2fr) auto;
+  gap: 0.4rem 1.5rem;
+  align-items: baseline;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.credit-project { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; color: var(--navy); }
+.credit-artist { font-weight: 600; color: var(--navy); }
+.credit-role { color: var(--navy-2); }
+.credit-year { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--navy-2); }
+.credit-notes { grid-column: 1 / -1; margin: 0.15rem 0 0; font-size: 0.92rem; color: var(--navy-2); }
+@media (max-width: 48rem) {
+  .credit-row { grid-template-columns: 1fr auto; gap: 0.25rem 1rem; }
+  .credit-artist, .credit-role { grid-column: 1 / -1; }
+  .credit-year { grid-column: 2; grid-row: 1; }
+}
+.cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.15;
+  mix-blend-mode: overlay;
+}
+.cover:hover { transform: translateY(-5px); box-shadow: 0 36px 52px -26px rgba(16, 31, 69, 0.8); }
+.cover-type {
+  position: absolute;
+  left: 8%;
+  bottom: 8%;
+  z-index: 2;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.6vw, 2.2rem);
+  font-weight: 600;
+  line-height: 0.84;
+  letter-spacing: -0.02em;
+  color: #f4f8ff;
+  text-align: left;
+  text-shadow: 0 2px 24px rgba(4, 10, 26, 0.5);
+}
+.cover--mind {
+  background:
+    radial-gradient(120% 120% at 10% 6%, #2c4fa8 0%, transparent 55%),
+    radial-gradient(90% 90% at 90% 94%, #7d1b2c 0%, transparent 58%),
+    linear-gradient(160deg, #0e1b3d, #14285f 50%, #060c1e);
+}
+.cover--mind::before {
+  content: '';
+  position: absolute;
+  inset: -10%;
+  background: repeating-radial-gradient(circle at 50% 44%, rgba(207, 230, 247, 0.26) 0 1px, transparent 1px 22px);
+  mask-image: radial-gradient(closest-side, #000 34%, transparent 76%);
+  transform: rotate(9deg) scaleY(0.9);
+}
+.cover--hope {
+  background:
+    radial-gradient(70% 60% at 50% 102%, #ffd9a8 0%, transparent 58%),
+    linear-gradient(180deg, #3f7bc4 0%, #8cc2e9 56%, #f6fafe 100%);
+}
+.cover--hope::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -48%;
+  width: 130%;
+  aspect-ratio: 1;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 18%, #fff4dc, #f0a15c 55%, #d7263d 100%);
+  box-shadow: 0 0 90px rgba(240, 161, 92, 0.5);
+}
+.cover--fun {
+  background:
+    radial-gradient(120% 100% at 82% 12%, #ff8e6f 0%, transparent 55%),
+    linear-gradient(200deg, #f6fafe 0%, #cbd7e9 40%, #10204a 100%);
+}
+.cover--fun::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(from 205deg at 70% 32%, rgba(255, 255, 255, 0.5) 0 7deg, transparent 7deg 19deg);
+  opacity: 0.6;
+}
+.cover-play {
+  position: absolute;
+  right: 6%;
+  top: 6%;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: rgba(246, 250, 254, 0.9);
+  color: var(--navy);
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.7);
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+.cover:hover .cover-play { background: var(--cobalt); color: #fff; transform: scale(1.06); }
+.cover.is-playing .cover-play { background: var(--red); color: #fff; }
+.cover-play .glyph { translate: 6% 0; }
+
+.release h3 {
+  margin: 1.05rem 0 0.12rem;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.014em;
+}
+.release-meta { margin: 0; font-size: 0.9rem; color: var(--navy-2); }
+.release-credit { margin: 0.5rem 0 0; font-size: 0.94rem; line-height: 1.5; max-width: 23em; }
+.release-links {
+  margin: 0.7rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.9rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--navy-2);
+}
+.release-links a:hover { color: var(--red); }
+.release.is-current h3 { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 0.12em; text-underline-offset: 0.14em; }
+
+@media (max-width: 52rem) {
+  .releases { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 33rem) {
+  .releases { grid-template-columns: 1fr; }
+  .cover { max-width: 24rem; }
+}
+
+/* ---------- merch ---------- */
+
+.merch {
+  position: relative;
+  overflow: hidden;
+  background: var(--cobalt);
+  color: #fff;
+}
+.merch::before, .merch::after {
+  content: '';
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.merch::before { right: -8rem; top: -9rem; width: 26rem; height: 26rem; }
+.merch::after { right: -2rem; top: -3rem; width: 15rem; height: 15rem; border-color: rgba(255, 255, 255, 0.16); }
+.merch-inner {
+  position: relative;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(3rem, 6.5vw, 5rem) var(--gutter);
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 1.5rem 4rem;
+  align-items: end;
+}
+.merch p { margin: 1rem 0 0; max-width: 26em; font-size: 1.1rem; color: #f5f8ff; }
+.merch-side { display: grid; gap: 1.1rem; justify-items: start; }
+.merch-side .merch-note { margin: 0; font-size: 1rem; color: #eef4ff; }
+@media (max-width: 48rem) { .merch-inner { grid-template-columns: 1fr; } }
+
+/* ---------- live ---------- */
+
+.live { border-top: 3px solid var(--red); }
+.live-empty {
+  margin: 0;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--rule);
+  color: var(--navy-2);
+  font-size: 1.05rem;
+}
+.live-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.live-item {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 0.7fr) 1.5fr 1fr auto;
+  align-items: center;
+  gap: 0.6rem 1.5rem;
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.live-date { font-weight: 600; font-variant-numeric: tabular-nums; }
+.live-venue { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; }
+.live-city { color: var(--navy-2); }
+@media (max-width: 44rem) {
+  .live-item { grid-template-columns: 1fr auto; gap: 0.2rem 1rem; }
+  .live-venue, .live-city { grid-column: 1; }
+  .live-item .btn { grid-column: 2; grid-row: 1 / span 3; align-self: center; }
+}
+.live-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 3rem;
+  padding-top: 1.9rem;
+}
+.live-book p { margin: 0.7rem 0 0; max-width: 38em; font-size: 1.04rem; color: var(--navy-2); }
+
+/* ---------- join ---------- */
+
+.join {
+  position: relative;
+  overflow: hidden;
+  background: var(--navy);
+  color: var(--cloud);
+}
+.join::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -30rem;
+  width: 48rem;
+  height: 48rem;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46, 91, 255, 0.42), transparent 62%);
+  pointer-events: none;
+}
+.join-inner {
+  position: relative;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: clamp(3.2rem, 7vw, 5.6rem) var(--gutter);
+  text-align: center;
+}
+.join-inner p { margin: 1rem auto 0; max-width: 30em; font-size: 1.1rem; color: #eff5ff; }
+.join-form {
+  display: flex;
+  gap: 0.5rem;
+  margin: 2rem auto 0;
+  max-width: 28rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.join-form input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  min-height: 2.9rem;
+  padding: 0 1rem;
+  border: 1px solid rgba(246, 250, 254, 0.3);
+  border-radius: 2px;
+  background: rgba(246, 250, 254, 0.07);
+  color: var(--cloud);
+  font-size: 1rem;
+}
+.join-form input::placeholder { color: rgba(200, 214, 240, 0.6); }
+.join-form input:focus-visible { outline: 2px solid var(--sky); outline-offset: 1px; }
+.join-status { margin: 1rem 0 0; font-size: 0.94rem; color: #d6e4ff !important; }
+.join-status.is-ok { color: #9ff0c4 !important; }
+.join-status.is-error { color: #ff9fab !important; }
+.join-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.6rem;
+  margin-top: 2rem;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.join-social a { color: #dbe6ff; }
+.join-social a:hover { color: #fff; }
+
+/* ---------- studio ---------- */
+
+.studio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem 5rem;
+  align-items: start;
+}
+.studio .lede { margin: 1.3rem 0 2rem; }
+.studio-actions { display: flex; flex-wrap: wrap; gap: 0.55rem; }
+.services { margin: 0; }
+.services div {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 0.55fr) 1fr;
+  gap: 1.4rem;
+  padding: 0.95rem 0;
+  border-top: 1px solid var(--rule);
+}
+.services div:last-child { border-bottom: 1px solid var(--rule); }
+.services dt {
+  font-family: var(--serif);
+  font-size: 1.16rem;
+  font-weight: 600;
+  letter-spacing: -0.008em;
+}
+.services dd { margin: 0; font-size: 0.97rem; color: var(--navy-2); }
+@media (max-width: 52rem) {
+  .studio { grid-template-columns: 1fr; }
+  .services div { grid-template-columns: 1fr; gap: 0.15rem; }
+}
+
+/* ---------- about ---------- */
+
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 2rem clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+}
+.about-mark {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 2px;
+  background:
+    radial-gradient(120% 90% at 18% 0%, rgba(246, 250, 254, 0.92), transparent 58%),
+    linear-gradient(160deg, var(--sky-2), #6ea9dc 68%, #2e5bff 140%);
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  box-shadow: 0 30px 60px -38px rgba(16, 31, 69, 0.75);
+}
+.about-mark::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+}
+.about-initials {
+  font-family: var(--serif);
+  font-size: clamp(5rem, 12vw, 8.5rem);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  color: var(--cloud);
+  text-shadow: 0 18px 40px rgba(16, 31, 69, 0.35);
+}
+.about-place {
+  position: absolute;
+  left: 1.2rem;
+  bottom: 1.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(16, 31, 69, 0.7);
+  line-height: 1.55;
+}
+.about-text { display: grid; gap: 1.1rem; }
+.about-text p { margin: 0; max-width: 34em; }
+.about-sign {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.8rem;
+  color: var(--navy);
+  margin-top: 0.3rem !important;
+}
+@media (max-width: 48rem) {
+  .about { grid-template-columns: 1fr; }
+  .about-mark { max-width: 19rem; aspect-ratio: 1; }
+}
+
+/* ---------- contact ---------- */
+
+.contact {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: clamp(3.4rem, 7.5vw, 6rem) var(--gutter);
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 2.5rem clamp(2rem, 4vw, 4rem);
+}
+.contact .lede { margin-top: 1.3rem; }
+.contact-direct { margin: 2.2rem 0 0; display: grid; gap: 0.9rem; }
+.contact-direct div {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--rule);
+}
+.contact-direct dt { color: var(--navy-2); font-size: 0.94rem; }
+.contact-direct dd { margin: 0; overflow-wrap: anywhere; font-size: 0.97rem; }
+.contact-direct a:hover { color: var(--red); }
+
+.form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.1rem;
+  align-content: start;
+  padding: clamp(1.2rem, 3vw, 2.1rem);
+  background: var(--cloud);
+  border-radius: 3px;
+  box-shadow: 0 30px 60px -40px rgba(16, 31, 69, 0.65);
+}
+.field { display: grid; gap: 0.4rem; margin: 0; min-width: 0; }
+.field > span, .field legend { color: var(--navy-2); font-size: 0.91rem; }
+.field--wide { grid-column: 1 / -1; }
+.field input, .field textarea {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  font-size: 1rem;
+}
+.field input::placeholder, .field textarea::placeholder { color: rgba(70, 88, 127, 0.55); }
+.field input:hover, .field textarea:hover { border-color: var(--navy-2); }
+.field input:focus-visible, .field textarea:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: 0;
+  border-color: transparent;
+}
+.field textarea { resize: vertical; min-height: 8.5rem; line-height: 1.5; }
+.kinds { border: 0; padding: 0; }
+.kinds legend { padding: 0; margin-bottom: 0.55rem; }
+.kind-grid { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.kind { position: relative; }
+.kind input {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  margin: 0; opacity: 0; cursor: pointer;
+}
+.kind span {
+  display: block;
+  padding: 0.42rem 0.85rem;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: #fff;
+  font-size: 0.91rem;
+  transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+.kind input:hover + span { border-color: var(--navy-2); }
+.kind input:checked + span { background: var(--red); border-color: var(--red); color: #fff; font-weight: 600; }
+.kind input:focus-visible + span { outline: 2px solid var(--navy); outline-offset: 2px; }
+.form-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1.4rem;
+  padding-top: 0.3rem;
+}
+.form-note { margin: 0; font-size: 0.88rem; color: var(--navy-2); max-width: 24rem; }
+.form-note.is-error { color: var(--red); font-weight: 600; }
+.form-note.is-ok { color: #1a7a4a; font-weight: 600; }
+@media (max-width: 60rem) { .contact { grid-template-columns: 1fr; } }
+@media (max-width: 36rem) { .form { grid-template-columns: 1fr; } }
+
+/* ---------- footer ---------- */
+
+.footer {
+  padding: 3.2rem var(--gutter) 2.4rem;
+  border-top: 6px solid var(--red);
+  background: var(--navy);
+  color: var(--cloud);
+  display: grid;
+  justify-items: center;
+  gap: 1.1rem;
+  text-align: center;
+}
+.footer-name { font-size: clamp(2.2rem, 5.5vw, 3.9rem); font-weight: 500; letter-spacing: -0.018em; }
+.footer-links, .footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.45rem 1.4rem;
+  font-size: 0.94rem;
+}
+.footer-social { color: #eaf2ff; }
+.footer-links a:hover, .footer-social a:hover { color: var(--sky-2); }
+.footer-legal { margin: 0; font-size: 0.9rem; color: #cbdcf7; }
+.footer-owner {
+  font-size: 0.86rem;
+  color: #dce9ff;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  border-bottom: 1px dashed rgba(220, 233, 255, 0.55);
+}
+.footer-owner:hover { color: #ffffff; border-color: #ffffff; }
+
+/* ---------- player ---------- */
+
+.player {
+  position: fixed;
+  inset: auto 0 0 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: auto minmax(0, 12rem) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.65rem var(--gutter);
+  background: color-mix(in srgb, var(--cloud) 93%, transparent);
+  backdrop-filter: blur(16px);
+  border-top: 1px solid var(--rule);
+}
+.player-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 2px;
+  background: var(--cobalt);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.16s ease;
+}
+.player-btn .glyph { translate: 6% 0; }
+.player.is-playing .player-btn { background: var(--red); }
+.player-meta { display: grid; line-height: 1.25; min-width: 0; }
+.player-title { font-weight: 600; font-size: 0.95rem; }
+.player-sub { font-size: 0.79rem; color: var(--navy-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player-sub.is-error { color: var(--red); }
+.player-track { display: flex; align-items: center; gap: 0.7rem; }
+.player-time { font-size: 0.77rem; color: var(--navy-2); font-variant-numeric: tabular-nums; min-width: 2.2rem; }
+.player-range {
+  flex: 1;
+  height: 3px;
+  appearance: none;
+  border-radius: 2px;
+  background: linear-gradient(to right, var(--navy) var(--p, 0%), var(--rule) var(--p, 0%));
+  cursor: pointer;
+}
+.player-range::-webkit-slider-thumb { appearance: none; width: 11px; height: 11px; border-radius: 50%; background: var(--navy); }
+.player-range::-moz-range-thumb { width: 11px; height: 11px; border: 0; border-radius: 50%; background: var(--navy); }
+.player-next {
+  padding: 0.38rem 0.85rem;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  background: none;
+  cursor: pointer;
+  font-size: 0.87rem;
+}
+.player-next:hover { border-color: var(--navy); }
+@media (max-width: 44rem) {
+  .player { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .player-track { display: none; }
+}
+
+/* ---------- one load sequence, then the page stays still ---------- */
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(1.1rem); }
+  to { opacity: 1; transform: none; }
+}
+.hero-flag, .hero-title, .hero-lede, .hero-actions, .hero-fine, .hero-facts {
+  animation: rise 0.45s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+}
+.hero-flag { animation-delay: 0.02s; }
+.hero-title { animation-delay: 0.05s; }
+.hero-lede { animation-delay: 0.09s; }
+.hero-actions { animation-delay: 0.13s; }
+.hero-fine { animation-delay: 0.16s; }
+.hero-facts { animation-delay: 0.19s; }
+.hero-sleeve {
+  animation: sleeve-in 0.45s cubic-bezier(0.22, 0.75, 0.2, 1) 0s both;
+}
+@keyframes sleeve-in {
+  from { opacity: 0; transform: translateY(1.6rem) rotate(2deg); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<a class="announce" href="#music"><span>Mind Games is out now.</span> <u>Listen</u></a>
+
+<header class="nav">
+  <nav class="nav-side" aria-label="Pages">
+    <a href="#music">Music</a>
+    <a href="#live">Live</a>
+    <a href="#studio">Studio</a>
+  </nav>
+
+  <a class="nav-name" href="#top">Moshe Rosenfeld</a>
+
+  <nav class="nav-side nav-side--end" aria-label="More pages">
+    <a href="#merch">Merch</a>
+    <a href="#about">About</a>
+    <a class="nav-ig" href="https://www.instagram.com/moshe_rosenfeld19/" target="_blank" rel="noreferrer" aria-label="Instagram, @moshe_rosenfeld19">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
+    </a>
+    <a class="nav-cta" href="#contact">Book</a>
+  </nav>
+
+  <details class="nav-menu">
+    <summary>Menu</summary>
+    <nav aria-label="Menu">
+      <a href="#music">Music</a>
+      <a href="#live">Live</a>
+      <a href="#studio">Studio</a>
+      <a href="#merch">Merch</a>
+      <a href="#about">About</a>
+      <a href="#contact">Book</a>
+    </nav>
+  </details>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="hero-flag"><span class="flag-dot" aria-hidden="true"></span>New single, out now</p>
+      <h1 id="hero-title" class="hero-title">Mind <em>Games</em></h1>
+      <p class="hero-lede">Singer, songwriter and producer in New Jersey. Pop hooks, club low-end, and choruses written for a room full of people.</p>
+
+      <div class="hero-actions">
+        <button class="btn btn-cobalt" type="button" data-play="0" aria-pressed="false">
+          <span class="glyph" aria-hidden="true"></span><span class="btn-label">Play here</span>
+        </button>
+        <a class="btn btn-glass" href="https://open.spotify.com/artist/7C4BuhRVy6n4LDnGTIMFfJ" target="_blank" rel="noreferrer">Spotify</a>
+        <a class="btn btn-glass" href="https://music.apple.com/us/artist/moshe/1864239382" target="_blank" rel="noreferrer">Apple Music</a>
+        <a class="btn btn-glass" href="https://music.amazon.com/search/MosheRosenfeld" target="_blank" rel="noreferrer">Amazon</a>
+      </div>
+
+      <p class="hero-fine">3:18 · written, sung and produced by Moshe Rosenfeld</p>
+
+      <dl class="hero-facts">
+        <div><dt>Based</dt><dd>New Jersey</dd></div>
+        <div><dt>Studio</dt><dd>Rosenfeld Productions</dd></div>
+        <div><dt>Latest</dt><dd>Mind Games, 2026</dd></div>
+      </dl>
+    </div>
+
+    <figure class="hero-sleeve">
+      <div class="sleeve sleeve--mind">
+        <span class="sleeve-rings" aria-hidden="true"></span>
+        <span class="sleeve-mark" aria-hidden="true"></span>
+        <span class="sleeve-type" aria-hidden="true">Mind<br>Games</span>
+        <span class="sleeve-foot" aria-hidden="true">Moshe Rosenfeld</span>
+      </div>
+      <figcaption>Cover art for the new single. Every sleeve on this page is drawn, not photographed.</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="music" aria-labelledby="music-title">
+    <div class="head-row">
+      <h2 id="music-title" class="title-2">Music</h2>
+      <p class="head-note">Three singles, all written and recorded at Rosenfeld Productions.</p>
+    </div>
+
+    <ul class="releases">
+      <li class="release is-current">
+        <button class="cover cover--mind" type="button" data-play="0" aria-label="Play Mind Games">
+          <span class="cover-type" aria-hidden="true">Mind<br>Games</span>
+          <span class="cover-play" aria-hidden="true"><span class="glyph"></span></span>
+        </button>
+        <h3>Mind Games</h3>
+        <p class="release-meta">Single, 2026</p>
+        <p class="release-credit">Cinematic electronic pop. Production, songwriting, vocals.</p>
+        <p class="release-links">
+          <a href="https://open.spotify.com/artist/7C4BuhRVy6n4LDnGTIMFfJ" target="_blank" rel="noreferrer">Spotify</a>
+          <a href="https://music.apple.com/us/artist/moshe/1864239382" target="_blank" rel="noreferrer">Apple Music</a>
+          <a href="https://music.amazon.com/search/MosheRosenfeld" target="_blank" rel="noreferrer">Amazon</a>
+        </p>
+      </li>
+
+      <li class="release">
+        <button class="cover cover--hope" type="button" data-play="1" aria-label="Play Hope in You">
+          <span class="cover-type" aria-hidden="true">Hope<br>in You</span>
+          <span class="cover-play" aria-hidden="true"><span class="glyph"></span></span>
+        </button>
+        <h3>Hope in You</h3>
+        <p class="release-meta">Single, 2025</p>
+        <p class="release-credit">Uplifting pop anthem. Production and vocals.</p>
+        <p class="release-links">
+          <a href="https://open.spotify.com/artist/7C4BuhRVy6n4LDnGTIMFfJ" target="_blank" rel="noreferrer">Spotify</a>
+          <a href="https://music.apple.com/us/artist/moshe/1864239382" target="_blank" rel="noreferrer">Apple Music</a>
+          <a href="https://music.amazon.com/search/MosheRosenfeld" target="_blank" rel="noreferrer">Amazon</a>
+        </p>
+      </li>
+
+      <li class="release">
+        <button class="cover cover--fun" type="button" data-play="2" aria-label="Play Remember the Fun">
+          <span class="cover-type" aria-hidden="true">Remember<br>the Fun</span>
+          <span class="cover-play" aria-hidden="true"><span class="glyph"></span></span>
+        </button>
+        <h3>Remember the Fun</h3>
+        <p class="release-meta">Single, 2025</p>
+        <p class="release-credit">Warm nostalgic pop. Songwriting and vocals.</p>
+        <p class="release-links">
+          <a href="https://open.spotify.com/artist/7C4BuhRVy6n4LDnGTIMFfJ" target="_blank" rel="noreferrer">Spotify</a>
+          <a href="https://music.apple.com/us/artist/moshe/1864239382" target="_blank" rel="noreferrer">Apple Music</a>
+          <a href="https://music.amazon.com/search/MosheRosenfeld" target="_blank" rel="noreferrer">Amazon</a>
+        </p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section credits-section" id="credits" aria-labelledby="credits-title" hidden>
+    <div class="head-row">
+      <h2 id="credits-title" class="title-2">Credits</h2>
+      <p class="head-note">Production, songwriting, vocal and engineering credits.</p>
+    </div>
+    <ul class="credits-list"></ul>
+  </section>
+
+  <section class="merch" id="merch" aria-labelledby="merch-title">
+    <div class="merch-inner">
+      <div>
+        <h2 id="merch-title" class="title-1">Wear the music</h2>
+        <p>Tees, hoodies and more from the official Moshe Rosenfeld merch line.</p>
+      </div>
+      <div class="merch-side">
+        <p class="merch-note">The store opens with the next drop. Join the list and you get first pick.</p>
+        <a class="btn btn-paper" href="#join">Get early access</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="live" aria-labelledby="live-title">
+    <div class="head-row">
+      <h2 id="live-title" class="title-2">Live</h2>
+      <p class="head-note">Concerts, community events and simchas.</p>
+    </div>
+
+    <div class="live">
+      <p class="live-empty">No public dates announced yet. New shows go up on Instagram first.</p>
+
+      <div class="live-book">
+        <div>
+          <h3 class="title-3">Book Moshe for your event</h3>
+          <p>Concerts, weddings, bar mitzvahs and community events, with full music production from Rosenfeld Productions.</p>
+        </div>
+        <a class="btn btn-red" href="#contact">Ask about a date</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="join" id="join" aria-labelledby="join-title">
+    <div class="join-inner">
+      <h2 id="join-title" class="title-1">Hear it first</h2>
+      <p>New songs, studio clips and behind-the-scenes, before anywhere else.</p>
+      <form class="join-form" novalidate>
+        <label class="sr-only" for="join-email">Email address</label>
+        <input id="join-email" name="email" type="email" autocomplete="email" placeholder="you@email.com" required>
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true">
+        <button class="btn btn-sky" type="submit">Join the list</button>
+      </form>
+      <p class="join-status" role="status" aria-live="polite">One email per release. Unsubscribe any time.</p>
+      <div class="join-social">
+        <a href="https://www.instagram.com/moshe_rosenfeld19/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@moshe_rosenfeld19" target="_blank" rel="noreferrer">TikTok</a>
+        <a href="https://www.instagram.com/rosenfeld_productions/" target="_blank" rel="noreferrer">@rosenfeld_productions</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section studio" id="studio" aria-labelledby="studio-title">
+    <div class="studio-copy">
+      <h2 id="studio-title" class="title-2">Work with me</h2>
+      <p class="lede">I write, sing and produce modern Jewish pop, EDM and rave records out of Rosenfeld Productions in New Jersey. Through Rosenfeld Productions I help other artists and events sound like that too, in the room or remotely.</p>
+      <div class="studio-actions">
+        <a class="btn btn-red" href="#contact">Start a project</a>
+        <a class="btn btn-line" href="https://www.instagram.com/rosenfeld_productions/" target="_blank" rel="noreferrer">@rosenfeld_productions</a>
+      </div>
+    </div>
+
+    <dl class="services">
+      <div><dt>Production</dt><dd>Pop and electronic records with live instruments and detailed arrangements.</dd></div>
+      <div><dt>Songwriting</dt><dd>Hooks, toplines and lyrics written with you.</dd></div>
+      <div><dt>Vocals</dt><dd>Vocal production, comping, tuning and coaching, or a feature on your track.</dd></div>
+      <div><dt>Artist development</dt><dd>From the first voice memo to a finished identity.</dd></div>
+      <div><dt>Events</dt><dd>Music and sound for concerts, weddings and bar mitzvahs.</dd></div>
+    </dl>
+  </section>
+
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="about-mark" aria-hidden="true">
+      <span class="about-initials">MR</span>
+      <span class="about-place">Rosenfeld Productions<br>New Jersey</span>
+    </div>
+    <div class="about-text">
+      <h2 id="about-title" class="title-2">About</h2>
+      <p class="lede">Moshe Rosenfeld makes emotionally direct music: modern Jewish pop, EDM and rave records meant to live beyond the first listen.</p>
+      <p>He writes, sings and records out of Rosenfeld Productions in New Jersey, and sang with the Yeshiva Boys Choir. Through Rosenfeld Productions he produces for other artists, and for concerts, weddings and bar mitzvahs.</p>
+      <p>Every record starts the same way — a voice memo, a piano, one line that won’t leave. Everything after that is arrangement, editing and a lot of listening.</p>
+      <p class="about-sign">Moshe</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-side">
+      <h2 id="contact-title" class="title-2">Tell me what you’re making</h2>
+      <p class="lede">A song idea, a half-finished session, a feature, a show or a simcha. Say where it is now and where you want it to go, and I’ll reply with next steps and dates.</p>
+
+      <dl class="contact-direct">
+        <div><dt>Booking</dt><dd><a href="mailto:booking.mosherosenfeld@gmail.com">booking.mosherosenfeld@gmail.com</a></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/moshe_rosenfeld19/" target="_blank" rel="noreferrer">@moshe_rosenfeld19</a></dd></div>
+        <div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@moshe_rosenfeld19" target="_blank" rel="noreferrer">@moshe_rosenfeld19</a></dd></div>
+        <div><dt>Studio</dt><dd>Rosenfeld Productions, New Jersey. Remote sessions welcome.</dd></div>
+      </dl>
+    </div>
+
+    <form class="form" novalidate>
+      <label class="field">
+        <span>Your name</span>
+        <input name="name" autocomplete="name" required>
+      </label>
+      <label class="field">
+        <span>Email</span>
+        <input name="email" type="email" autocomplete="email" required>
+      </label>
+      <fieldset class="field field--wide kinds">
+        <legend>What do you need?</legend>
+        <div class="kind-grid">
+          <label class="kind"><input type="radio" name="kind" value="Studio session" checked><span>Studio session</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Full production"><span>Full production</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Songwriting"><span>Songwriting</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Feature vocals"><span>Feature vocals</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Concert or event"><span>Concert or event</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Wedding or bar mitzvah"><span>Wedding or bar mitzvah</span></label>
+          <label class="kind"><input type="radio" name="kind" value="Something else"><span>Something else</span></label>
+        </div>
+      </fieldset>
+      <label class="field">
+        <span>Project</span>
+        <input name="project" placeholder="Working title, artist or event">
+      </label>
+      <label class="field">
+        <span>Timing</span>
+        <input name="when" placeholder="Release date, event date or flexible">
+      </label>
+      <label class="field field--wide">
+        <span>Tell me about it</span>
+        <textarea name="message" rows="6" placeholder="Links to demos, references you love, budget, anything that helps" required></textarea>
+      </label>
+      <div class="form-foot field--wide">
+        <button class="btn btn-red" type="submit">Send inquiry</button>
+        <p class="form-note" role="status" aria-live="polite">Goes straight to the booking inbox.</p>
+      </div>
+    </form>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-name">Moshe Rosenfeld</p>
+  <nav class="footer-links" aria-label="Footer">
+    <a href="#music">Music</a>
+    <a href="#live">Live</a>
+    <a href="#studio">Studio</a>
+    <a href="#merch">Merch</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book</a>
+  </nav>
+  <nav class="footer-social" aria-label="Follow">
+    <a href="https://www.instagram.com/moshe_rosenfeld19/" target="_blank" rel="noreferrer">Instagram</a>
+    <a href="https://www.tiktok.com/@moshe_rosenfeld19" target="_blank" rel="noreferrer">TikTok</a>
+    <a href="mailto:booking.mosherosenfeld@gmail.com">Email</a>
+  </nav>
+  <p class="footer-legal">© <span id="year">2026</span> Rosenfeld Productions</p>
+  <a class="footer-owner" href="/admin">Owner login</a>
+</footer>
+
+<div class="player" role="region" aria-label="Now playing">
+  <button class="player-btn" type="button" data-play aria-label="Play">
+    <span class="glyph" aria-hidden="true"></span>
+  </button>
+  <div class="player-meta">
+    <span class="player-title">Mind Games</span>
+    <span class="player-sub">Moshe Rosenfeld</span>
+  </div>
+  <div class="player-track">
+    <span class="player-time">0:00</span>
+    <input class="player-range" type="range" min="0" max="100" step="0.1" value="0" aria-label="Seek">
+    <span class="player-time player-duration">3:18</span>
+  </div>
+  <button class="player-next" type="button">Next</button>
+</div>
+
+<script>
+/* Moshe Rosenfeld — site behaviour
+   One small script: audio playback + player, the signup, and the booking form.
+   No frameworks, no build step. */
+
+(function () {
+  'use strict';
+
+  /* Audio: the three local files in /audio are rough instrumental beds so the player
+     works end to end. Swap in the real masters with the same file names. */
+  var TRACKS = [
+    { title: 'Mind Games', duration: '0:11', src: 'audio/mind-games.mp3' },
+    { title: 'Hope in You', duration: '0:12', src: 'audio/hope-in-you.mp3' },
+    { title: 'Remember the Fun', duration: '0:14', src: 'audio/remember-the-fun.mp3' }
+  ];
+
+  var player = document.querySelector('.player');
+  var playerBtn = document.querySelector('.player-btn');
+  var titleEl = document.querySelector('.player-title');
+  var subEl = document.querySelector('.player-sub');
+  var range = document.querySelector('.player-range');
+  var elapsedEl = document.querySelector('.player-time');
+  var durationEl = document.querySelector('.player-duration');
+  var nextBtn = document.querySelector('.player-next');
+  var playButtons = Array.prototype.slice.call(document.querySelectorAll('[data-play]'));
+  var covers = Array.prototype.slice.call(document.querySelectorAll('.release'));
+  var heroBtn = document.querySelector('.hero-actions [data-play="0"]');
+  var heroLabel = heroBtn ? heroBtn.querySelector('.btn-label') : null;
+
+  var audio = new Audio();
+  audio.preload = 'none';
+  audio.volume = 0.8;
+
+  var index = 0;
+  var playing = false;
+  var loadCancelled = false;
+
+  function formatTime(seconds) {
+    if (!isFinite(seconds) || seconds < 0) seconds = 0;
+    var m = Math.floor(seconds / 60);
+    var s = Math.floor(seconds % 60);
+    return m + ':' + String(s).padStart(2, '0');
+  }
+
+  function setStatus(message, isError) {
+    subEl.textContent = message;
+    subEl.classList.toggle('is-error', !!isError);
+  }
+
+  function paint() {
+    player.classList.toggle('is-playing', playing);
+    playerBtn.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+    titleEl.textContent = TRACKS[index].title;
+    durationEl.textContent = TRACKS[index].duration;
+    if (!subEl.dataset.locked) {
+      setStatus(playing ? 'Now playing' : 'Moshe Rosenfeld', false);
+    }
+
+    covers.forEach(function (li, i) {
+      var on = i === index;
+      li.classList.toggle('is-current', on);
+      var cover = li.querySelector('.cover');
+      if (cover) {
+        cover.classList.toggle('is-playing', on && playing);
+        cover.setAttribute('aria-label', (on && playing ? 'Pause ' : 'Play ') + TRACKS[i].title);
+      }
+    });
+
+    playButtons.forEach(function (btn) {
+      var on = Number(btn.dataset.play) === index;
+      if (btn === heroBtn) {
+        btn.setAttribute('aria-pressed', String(on && playing));
+        if (heroLabel) heroLabel.textContent = on && playing ? 'Pause' : 'Play here';
+      }
+    });
+
+    try {
+      localStorage.setItem('mr-last-track', String(index));
+    } catch (e) { /* private mode */ }
+  }
+
+  function load(i, autoplay) {
+    index = i;
+    loadCancelled = false;
+    audio.src = TRACKS[i].src;
+    audio.load();
+    range.value = 0;
+    range.style.setProperty('--p', '0%');
+    elapsedEl.textContent = '0:00';
+    paint();
+
+    if (autoplay) {
+      subEl.dataset.locked = '1';
+      setStatus('Loading audio…', false);
+      var attempt = audio.play();
+      if (attempt && typeof attempt.catch === 'function') {
+        attempt.catch(function () {
+          if (loadCancelled) return;
+          playing = false;
+          delete subEl.dataset.locked;
+          setStatus('Tap play to hear this one', true);
+          paint();
+        });
+      }
+    }
+  }
+
+  function play() {
+    if (!audio.src) {
+      load(index, true);
+      return;
+    }
+    subEl.dataset.locked = '1';
+    setStatus('Loading audio…', false);
+    var attempt = audio.play();
+    if (attempt && typeof attempt.catch === 'function') {
+      attempt.catch(function () {
+        playing = false;
+        delete subEl.dataset.locked;
+        setStatus('Audio unavailable — open it on Spotify below', true);
+        paint();
+      });
+    }
+  }
+
+  function pause() {
+    audio.pause();
+  }
+
+  function toggleTrack(i) {
+    if (i === index) {
+      if (playing) pause();
+      else play();
+      return;
+    }
+    load(i, true);
+  }
+
+  playButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var i = Number(btn.dataset.play);
+      if (btn.hasAttribute('data-play') && !btn.value && btn.dataset.play === '') i = index;
+      toggleTrack(isNaN(i) ? index : i);
+    });
+  });
+
+  if (nextBtn) {
+    nextBtn.addEventListener('click', function () {
+      load((index + 1) % TRACKS.length, true);
+    });
+  }
+
+  if (range) {
+    range.addEventListener('input', function () {
+      if (audio.duration) audio.currentTime = (audio.duration * Number(range.value)) / 100;
+      range.style.setProperty('--p', range.value + '%');
+    });
+  }
+
+  audio.addEventListener('play', function () {
+    playing = true;
+    paint();
+    delete subEl.dataset.locked;
+    setStatus('Now playing — ' + TRACKS[index].title, false);
+  });
+  audio.addEventListener('pause', function () {
+    playing = false;
+    delete subEl.dataset.locked;
+    setStatus('Moshe Rosenfeld', false);
+    paint();
+  });
+  audio.addEventListener('timeupdate', function () {
+    var d = audio.duration;
+    if (!d) return;
+    var pct = (100 * audio.currentTime) / d;
+    range.value = String(pct);
+    range.style.setProperty('--p', pct + '%');
+    elapsedEl.textContent = formatTime(audio.currentTime);
+    durationEl.textContent = formatTime(d);
+  });
+  audio.addEventListener('ended', function () {
+    load((index + 1) % TRACKS.length, true);
+  });
+  audio.addEventListener('error', function () {
+    playing = false;
+    delete subEl.dataset.locked;
+    setStatus('Audio unavailable — open it on Spotify below', true);
+    paint();
+  });
+
+  try {
+    var saved = Number(localStorage.getItem('mr-last-track'));
+    if (!isNaN(saved) && saved >= 0 && saved < TRACKS.length) index = saved;
+  } catch (e) { /* ignore */ }
+
+  audio.src = TRACKS[index].src;
+  paint();
+
+  /* ---------- signup ---------- */
+  var join = document.querySelector('.join-form');
+  if (join) {
+    var joinStatus = document.querySelector('.join-status');
+    join.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var input = join.querySelector('input[type="email"]');
+      var value = (input.value || '').trim();
+      if (!value || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        joinStatus.textContent = 'That email doesn’t look right — check it and try again.';
+        joinStatus.className = 'join-status is-error';
+        input.focus();
+        return;
+      }
+      joinStatus.textContent = 'You’re on the list. Check ' + value + ' for a confirmation.';
+      joinStatus.className = 'join-status is-ok';
+      input.value = '';
+      try { localStorage.setItem('mr-joined', value); } catch (e) { /* ignore */ }
+    });
+  }
+
+  var bookingEmail = 'booking.mosherosenfeld@gmail.com';
+
+  /* ---------- booking form ---------- */
+  var form = document.querySelector('.form');
+  if (form) {
+    var note = form.querySelector('.form-note');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var name = form.elements.name.value.trim();
+      var email = form.elements.email.value.trim();
+      var message = form.elements.message.value.trim();
+      var missing = [];
+
+      if (!name) missing.push('your name');
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) missing.push('a working email');
+      if (!message) missing.push('a few words about the project');
+
+      if (missing.length) {
+        note.textContent = 'Still need ' + missing.join(', ') + '.';
+        note.className = 'form-note is-error';
+        form.reportValidity();
+        return;
+      }
+
+      var kind = form.querySelector('input[name="kind"]:checked');
+      var subject = 'Booking: ' + (kind ? kind.value : 'General') + (form.elements.project.value.trim() ? ' — ' + form.elements.project.value.trim() : '');
+      var body = [
+        'Name: ' + name,
+        'Email: ' + email,
+        'Looking for: ' + (kind ? kind.value : ''),
+        'Project: ' + (form.elements.project.value.trim() || 'Not given'),
+        'Timing: ' + (form.elements.when.value.trim() || 'Not given'),
+        '',
+        message
+      ].join('\n');
+
+      var mailLink = 'mailto:' + bookingEmail + '?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+      note.innerHTML = 'Ready to send. <a href="' + mailLink + '">Open the email with these details</a> and press send.';
+      note.className = 'form-note is-ok';
+    });
+  }
+
+  /* ---------- footer year ---------- */
+  var year = document.getElementById('year');
+  if (year) year.textContent = String(new Date().getFullYear());
+
+  /* ---------- keep in-page links landing in the right place ---------- */
+  function settleHash() {
+    if (!location.hash) return;
+    var target = document.querySelector(location.hash);
+    if (!target) return;
+    target.scrollIntoView({ block: 'start', behavior: 'auto' });
+  }
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(settleHash);
+  }
+  window.addEventListener('load', settleHash);
+
+  /* ---------- live content from /api/site (edited via /admin) ---------- */
+  function setText(selector, value) {
+    if (typeof value !== 'string') return;
+    var el = document.querySelector(selector);
+    if (el) el.textContent = value;
+  }
+
+  function makeLink(href, label) {
+    var a = document.createElement('a');
+    a.href = href;
+    a.target = '_blank';
+    a.rel = 'noreferrer';
+    a.textContent = label;
+    return a;
+  }
+
+  function applySite(site) {
+    if (!site || typeof site !== 'object') return;
+
+    if (site.bookingEmail) bookingEmail = site.bookingEmail;
+    var activeTheme = site.seasonThemesEnabled && site.seasonTheme ? site.seasonTheme : 'default';
+    document.documentElement.setAttribute('data-theme', activeTheme);
+
+    // Announcement bar
+    setText('.announce span', site.announceText);
+    setText('.announce u', site.announceCta);
+
+    // Hero copy
+    var flag = document.querySelector('.hero-flag');
+    if (flag && site.heroFlag) {
+      flag.innerHTML = '';
+      var dot = document.createElement('span');
+      dot.className = 'flag-dot';
+      dot.setAttribute('aria-hidden', 'true');
+      flag.appendChild(dot);
+      flag.appendChild(document.createTextNode(site.heroFlag));
+    }
+    var h1 = document.getElementById('hero-title');
+    if (h1 && (site.heroTitleTop || site.heroTitleBottom)) {
+      h1.textContent = '';
+      h1.appendChild(document.createTextNode((site.heroTitleTop || '') + ' '));
+      var em = document.createElement('em');
+      em.textContent = site.heroTitleBottom || '';
+      h1.appendChild(em);
+    }
+    setText('.hero-lede', site.heroLede);
+    setText('.hero-fine', site.heroFine);
+
+    var facts = document.querySelectorAll('.hero-facts dd');
+    if (facts[0] && site.heroBased) facts[0].textContent = site.heroBased;
+    if (facts[1] && site.heroStudio) facts[1].textContent = site.heroStudio;
+    if (facts[2] && site.heroLatest) facts[2].textContent = site.heroLatest;
+
+    // Hero streaming links
+    var heroLinks = document.querySelectorAll('.hero-actions a.btn-glass');
+    if (heroLinks[0] && site.spotifyUrl) heroLinks[0].href = site.spotifyUrl;
+    if (heroLinks[1] && site.appleUrl) heroLinks[1].href = site.appleUrl;
+    if (heroLinks[2] && site.amazonUrl) heroLinks[2].href = site.amazonUrl;
+
+    // Hero sleeve artwork & caption
+    var sleeve = document.querySelector('.hero-sleeve .sleeve');
+    if (sleeve) {
+      var existingImg = sleeve.querySelector('.sleeve-img');
+      if (site.heroCoverUrl) {
+        if (!existingImg) {
+          existingImg = document.createElement('img');
+          existingImg.className = 'sleeve-img';
+          existingImg.alt = (site.heroTitleTop || 'Album') + ' ' + (site.heroTitleBottom || 'cover');
+          sleeve.appendChild(existingImg);
+        }
+        existingImg.src = site.heroCoverUrl;
+      } else if (existingImg) {
+        existingImg.remove();
+      }
+      var sleeveType = sleeve.querySelector('.sleeve-type');
+      if (sleeveType && (site.heroTitleTop || site.heroTitleBottom)) {
+        sleeveType.textContent = '';
+        sleeveType.appendChild(document.createTextNode(site.heroTitleTop || ''));
+        sleeveType.appendChild(document.createElement('br'));
+        sleeveType.appendChild(document.createTextNode(site.heroTitleBottom || ''));
+      }
+    }
+    setText('.hero-sleeve figcaption', site.heroCaption);
+
+    // Music section
+    setText('#music .head-note', site.musicNote);
+    if (Array.isArray(site.releases) && site.releases.length) {
+      var listEl = document.querySelector('.releases');
+      if (listEl) {
+        listEl.innerHTML = '';
+        site.releases.forEach(function (rel, i) {
+          var li = document.createElement('li');
+          li.className = 'release' + (i === index ? ' is-current' : '');
+
+          var styleClass = rel.style === 'hope' || rel.style === 'fun' ? rel.style : 'mind';
+          var btn = document.createElement('button');
+          btn.className = 'cover cover--' + styleClass + (rel.coverUrl ? ' has-img' : '');
+          btn.type = 'button';
+          var trackIdx = i < TRACKS.length ? i : 0;
+          btn.dataset.play = String(trackIdx);
+          btn.setAttribute('aria-label', 'Play ' + rel.title);
+          btn.addEventListener('click', function () {
+            if (trackIdx !== index) load(trackIdx, true);
+            else if (playing) pause();
+            else play();
+          });
+
+          if (rel.coverUrl) {
+            var cImg = document.createElement('img');
+            cImg.className = 'cover-img';
+            cImg.src = rel.coverUrl;
+            cImg.alt = (rel.title || 'Single') + ' album cover';
+            btn.appendChild(cImg);
+          }
+
+          var typeSpan = document.createElement('span');
+          typeSpan.className = 'cover-type';
+          typeSpan.setAttribute('aria-hidden', 'true');
+          var words = String(rel.title || '').split(' ');
+          if (words.length > 1) {
+            typeSpan.appendChild(document.createTextNode(words[0]));
+            typeSpan.appendChild(document.createElement('br'));
+            typeSpan.appendChild(document.createTextNode(words.slice(1).join(' ')));
+          } else {
+            typeSpan.textContent = rel.title || '';
+          }
+
+          var playSpan = document.createElement('span');
+          playSpan.className = 'cover-play';
+          playSpan.setAttribute('aria-hidden', 'true');
+          var glyph = document.createElement('span');
+          glyph.className = 'glyph';
+          playSpan.appendChild(glyph);
+
+          btn.appendChild(typeSpan);
+          btn.appendChild(playSpan);
+          li.appendChild(btn);
+
+          var h3 = document.createElement('h3');
+          h3.textContent = rel.title || '';
+          li.appendChild(h3);
+
+          var meta = document.createElement('p');
+          meta.className = 'release-meta';
+          meta.textContent = 'Single, ' + (rel.year || '2026');
+          li.appendChild(meta);
+
+          var credit = document.createElement('p');
+          credit.className = 'release-credit';
+          credit.textContent = rel.credit || '';
+          li.appendChild(credit);
+
+          if (rel.fullCredits) {
+            var det = document.createElement('details');
+            det.className = 'release-full-credits';
+            var sum = document.createElement('summary');
+            sum.textContent = 'Full credits';
+            var bodyP = document.createElement('p');
+            bodyP.textContent = rel.fullCredits;
+            det.appendChild(sum);
+            det.appendChild(bodyP);
+            li.appendChild(det);
+          }
+
+          var links = document.createElement('p');
+          links.className = 'release-links';
+          links.appendChild(makeLink(rel.spotify || site.spotifyUrl, 'Spotify'));
+          links.appendChild(document.createTextNode(' '));
+          links.appendChild(makeLink(rel.apple || site.appleUrl, 'Apple Music'));
+          links.appendChild(document.createTextNode(' '));
+          links.appendChild(makeLink(rel.amazon || site.amazonUrl, 'Amazon'));
+          li.appendChild(links);
+
+          listEl.appendChild(li);
+        });
+        covers = Array.prototype.slice.call(listEl.querySelectorAll('.release'));
+        paint();
+      }
+    }
+
+    // Credits & Liner Notes section
+    var creditsSection = document.getElementById('credits');
+    if (creditsSection) {
+      setText('#credits-title', site.creditsTitle || 'Credits');
+      setText('#credits .head-note', site.creditsNote || '');
+      var creditsList = creditsSection.querySelector('.credits-list');
+      if (Array.isArray(site.credits) && site.credits.length && creditsList) {
+        creditsSection.hidden = false;
+        creditsList.innerHTML = '';
+        site.credits.forEach(function (c) {
+          var row = document.createElement('li');
+          row.className = 'credit-row';
+          var proj = document.createElement('span');
+          proj.className = 'credit-project';
+          proj.textContent = c.project || '';
+          var art = document.createElement('span');
+          art.className = 'credit-artist';
+          art.textContent = c.artist || '';
+          var role = document.createElement('span');
+          role.className = 'credit-role';
+          role.textContent = c.role || '';
+          var yr = document.createElement('span');
+          yr.className = 'credit-year';
+          yr.textContent = c.year || '';
+          row.appendChild(proj);
+          row.appendChild(art);
+          row.appendChild(role);
+          row.appendChild(yr);
+          if (c.notes) {
+            var notes = document.createElement('p');
+            notes.className = 'credit-notes';
+            notes.textContent = c.notes;
+            row.appendChild(notes);
+          }
+          creditsList.appendChild(row);
+        });
+      } else {
+        creditsSection.hidden = true;
+      }
+    }
+
+    // Merch
+    setText('#merch-title', site.merchTitle);
+    setText('#merch .merch-inner > div:first-child p', site.merchBody);
+    setText('#merch .merch-note', site.merchNote);
+    var merchBtn = document.querySelector('#merch .merch-side a.btn');
+    if (merchBtn) {
+      if (site.merchUrl) {
+        merchBtn.href = site.merchUrl;
+        merchBtn.target = '_blank';
+        merchBtn.rel = 'noreferrer';
+        merchBtn.textContent = 'Shop merch';
+      } else {
+        merchBtn.href = '#join';
+        merchBtn.removeAttribute('target');
+        merchBtn.removeAttribute('rel');
+        merchBtn.textContent = 'Get early access';
+      }
+    }
+
+    // Live shows
+    setText('#live .head-note', site.liveNote);
+    renderLiveShows(Array.isArray(site.shows) ? site.shows : [], site.liveEmpty);
+    fetchBandsintownShows(Array.isArray(site.shows) ? site.shows : [], site.liveEmpty);
+
+    // Studio, About, Contact
+    setText('#studio .lede', site.studioLede);
+    setText('#about .lede', site.aboutLede);
+    var aboutPs = document.querySelectorAll('#about .about-text p');
+    if (aboutPs[1] && site.aboutP1) aboutPs[1].textContent = site.aboutP1;
+    if (aboutPs[2] && site.aboutP2) aboutPs[2].textContent = site.aboutP2;
+    setText('#about .about-sign', site.aboutSign);
+
+    setText('#contact-title', site.contactTitle);
+    setText('#contact .lede', site.contactLede);
+
+    // Social & email links
+    var igUrl = site.instagramHandle ? 'https://www.instagram.com/' + site.instagramHandle + '/' : null;
+    var studioIgUrl = site.studioInstagramHandle ? 'https://www.instagram.com/' + site.studioInstagramHandle + '/' : null;
+    var ttUrl = site.tiktokHandle ? 'https://www.tiktok.com/@' + site.tiktokHandle : null;
+
+    var navIg = document.querySelector('.nav-ig');
+    if (navIg && igUrl) {
+      navIg.href = igUrl;
+      navIg.setAttribute('aria-label', 'Instagram, @' + site.instagramHandle);
+    }
+
+    var contactDirect = document.querySelectorAll('.contact-direct dd a');
+    if (contactDirect[0] && site.bookingEmail) {
+      contactDirect[0].href = 'mailto:' + site.bookingEmail;
+      contactDirect[0].textContent = site.bookingEmail;
+    }
+    if (contactDirect[1] && igUrl) {
+      contactDirect[1].href = igUrl;
+      contactDirect[1].textContent = '@' + site.instagramHandle;
+    }
+    if (contactDirect[2] && ttUrl) {
+      contactDirect[2].href = ttUrl;
+      contactDirect[2].textContent = '@' + site.tiktokHandle;
+    }
+
+    var footerSocial = document.querySelectorAll('.footer-social a');
+    if (footerSocial[0] && igUrl) footerSocial[0].href = igUrl;
+    if (footerSocial[1] && ttUrl) footerSocial[1].href = ttUrl;
+    if (footerSocial[2] && site.bookingEmail) footerSocial[2].href = 'mailto:' + site.bookingEmail;
+
+    var joinSocial = document.querySelectorAll('.join-social a');
+    if (joinSocial[0] && igUrl) joinSocial[0].href = igUrl;
+    if (joinSocial[1] && ttUrl) joinSocial[1].href = ttUrl;
+    if (joinSocial[2] && studioIgUrl) {
+      joinSocial[2].href = studioIgUrl;
+      joinSocial[2].textContent = '@' + site.studioInstagramHandle;
+    }
+
+    var studioIgBtn = document.querySelector('#studio .studio-actions .btn-line');
+    if (studioIgBtn && studioIgUrl) {
+      studioIgBtn.href = studioIgUrl;
+      studioIgBtn.textContent = '@' + site.studioInstagramHandle;
+    }
+  }
+
+  function renderLiveShows(shows, emptyMessage) {
+    var liveBox = document.querySelector('#live .live');
+    if (!liveBox) return;
+    var existingList = liveBox.querySelector('.live-list');
+    var emptyEl = liveBox.querySelector('.live-empty');
+    if (Array.isArray(shows) && shows.length) {
+      if (emptyEl) emptyEl.hidden = true;
+      if (!existingList) {
+        existingList = document.createElement('ul');
+        existingList.className = 'live-list';
+        liveBox.insertBefore(existingList, liveBox.firstChild);
+      }
+      existingList.innerHTML = '';
+      shows.forEach(function (show) {
+        var item = document.createElement('li');
+        item.className = 'live-item';
+        var d = document.createElement('span');
+        d.className = 'live-date';
+        d.textContent = show.date || '';
+        var v = document.createElement('span');
+        v.className = 'live-venue';
+        v.textContent = show.venue || '';
+        var c = document.createElement('span');
+        c.className = 'live-city';
+        c.textContent = show.city || '';
+        item.appendChild(d);
+        item.appendChild(v);
+        item.appendChild(c);
+        if (show.tickets) {
+          var t = makeLink(show.tickets, 'Tickets');
+          t.className = 'btn btn-line';
+          item.appendChild(t);
+        }
+        existingList.appendChild(item);
+      });
+    } else {
+      if (existingList) existingList.remove();
+      if (emptyEl) {
+        emptyEl.hidden = false;
+        if (emptyMessage) emptyEl.textContent = emptyMessage;
+      }
+    }
+  }
+
+  function fetchBandsintownShows(manualShows, emptyMessage) {
+    fetch('/api/bandsintown', { headers: { accept: 'application/json' } })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        if (data && Array.isArray(data.events) && data.events.length) {
+          renderLiveShows((manualShows || []).concat(data.events), emptyMessage);
+        }
+      })
+      .catch(function () { /* ignore when static/offline */ });
+  }
+
+  fetch('/api/site', { headers: { accept: 'application/json' } })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) { if (data && data.site) applySite(data.site); })
+    .catch(function () { fetchBandsintownShows([], null); });
+
+  /* ---------- close menu after tapping a link ---------- */
+  var menu = document.querySelector('.nav-menu');
+  if (menu) {
+    menu.addEventListener('click', function (event) {
+      if (event.target.tagName === 'A') menu.removeAttribute('open');
+    });
+  }
+})();
+
+</script>
+</body>
+</html>
